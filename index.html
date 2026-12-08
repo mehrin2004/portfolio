@@ -1,182 +1,1179 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mehrin Kadhija | Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mehrin Kadhija S — UI/UX &amp; Product Designer</title>
+    <meta name="description" content="Portfolio of Mehrin Kadhija S — UI/UX &amp; Product Designer and Front-End Developer crafting thoughtful digital experiences, wireframes, and scalable interfaces.">
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-<link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts: Editorial Serif + Geometric Sans + Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<nav>
-    <h1>Mehrin Kadhija</h1>
+    <!-- Subtle Editorial Grid Backdrop -->
+    <div class="page-grain" aria-hidden="true"></div>
 
-    <div class="menu-toggle" id="menu-toggle">
-        <i class="fa-solid fa-bars"></i>
-    </div>
-
-    <div class="links" id="nav-links">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#education">Education</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-    </div>
-</nav>
-
-<section id="home" class="hero">
-
-    <div class="profile">
-        <img src="House Warming (3).jpg" alt="Profile">
-    </div>
-
-    <div class="hero-content">
-        <h2>Hello, I'm Mehrin</h2>
-        <h3>Full Stack Developer</h3>
-
-        <p>
-            MCA student passionate about building responsive websites,
-            full-stack applications and user-friendly web experiences.
-        </p>
-
-        <a href="Mehrin Kadhija S _2025.pdf" download>
-            <button>Download Resume</button>
-        </a>
-
-    </div>
-
-</section>
-
-<section id="about">
-
-    <h2>About Me</h2>
-
-    <div class="about-content">
-        <p>
-            I am Mehrin Kadhija, currently pursuing Master of Computer Applications.
-            I have strong knowledge in HTML, CSS, JavaScript, Java and MySQL.
-            I enjoy creating responsive websites and practical web applications.
-            My goal is to become a skilled Full Stack Developer and contribute to
-            innovative software solutions.
-        </p>
-    </div>
-
-</section>
-
-<section id="skills">
-
-    <h2>My Skills</h2>
-
-    <div class="skill-container">
-
-        <div class="skill-card">HTML</div>
-        <div class="skill-card">CSS</div>
-        <div class="skill-card">JavaScript</div>
-        <div class="skill-card">Java</div>
-        <div class="skill-card">MySQL</div>
-        <div class="skill-card">Node.js</div>
-
-    </div>
-
-</section>
-
-<section id="education">
-
-    <h2>Education</h2>
-
-    <div class="edu-card">
-        <h3>Master of Computer Applications (MCA)</h3>
-        <p>Rohini College of Engineering and Technology</p>
-        <p>2025 - 2027</p>
-    </div>
-
-    <div class="edu-card">
-        <h3>B.Sc Computer Science</h3>
-        <p>Sadakathullah Appa College, Tirunelveli</p>
-        <p>2022 - 2025</p>
-    </div>
-
-</section>
-
-<section id="projects">
-
-    <h2>Projects</h2>
-
-    <div class="project-grid">
-
-        <div class="project-card">
-            <h3>E-Commerce Website</h3>
-            <p>
-                Developed a full-stack e-commerce application using
-                Node.js, Express, MongoDB, EJS and CSS.
-            </p>
-        </div>
-
-        <div class="project-card">
-            <h3>Hotel Reservation System</h3>
-            <p>
-                Built a hotel booking website with user registration,
-                login, room reservation and MySQL database integration.
-            </p>
-        </div>
-
-    </div>
-
-</section>
-
-<section id="contact">
-
-    <h2>Contact Me</h2>
-
-    <div class="contact-box">
-
-        <p><i class="fa-solid fa-phone"></i> 7418020016</p>
-
-        <p><i class="fa-solid fa-envelope"></i> mehrin2004@gmail.com</p>
-
-        <p><i class="fa-solid fa-location-dot"></i> Tirunelveli, India</p>
-
-        <div class="icons">
-
-            <a href="https://wa.me/917418020016" target="_blank">
-                <i class="fa-brands fa-whatsapp"></i>
+    <!-- NAVIGATION -->
+    <header class="site-header" id="site-header">
+        <div class="container nav-inner">
+            <a href="#home" class="brand" aria-label="Mehrin Kadhija S Home">
+                <span class="brand-mark">
+                    <img src="House Warming (3).jpg" alt="Mehrin Kadhija S" onerror="this.style.display='none'">
+                    <span class="brand-initials">MK</span>
+                </span>
+                <span class="brand-name">Mehrin Kadhija</span>
+                <span class="brand-dot" aria-hidden="true"></span>
             </a>
 
-            <a href="https://github.com/mehrin2004" target="_blank">
-                <i class="fa-brands fa-github"></i>
-            </a>
+            <nav class="nav-links-wrap" id="nav-menu" aria-label="Primary Navigation">
+                <ul class="nav-links">
+                    <li><a href="#work" class="nav-link">Work</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#process" class="nav-link">Process</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#credentials" class="nav-link">Credentials</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
 
-            <a href="https://www.linkedin.com/in/mehrin-kadhija-100b072b1/" target="_blank">
-                <i class="fa-brands fa-linkedin"></i>
-            </a>
-
+            <div class="nav-controls">
+                <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="Switch color theme" title="Toggle Light / Dark theme">
+                    <i class="fa-regular fa-moon" id="theme-icon"></i>
+                </button>
+                <a href="Mehrin Kadhija S _2025.pdf" download class="btn btn-sm btn-secondary hide-mobile">
+                    <span>Resume</span>
+                    <i class="fa-solid fa-arrow-down"></i>
+                </a>
+                <a href="#contact" class="btn btn-sm btn-primary">Let’s Talk</a>
+                <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
         </div>
+    </header>
 
+    <main>
+
+        <!-- HERO SECTION -->
+        <section id="home" class="hero">
+            <div class="container hero-layout">
+
+                <div class="hero-copy">
+                    <div class="availability-pill reveal">
+                        <span class="pulse-dot" aria-hidden="true"></span>
+                        <span>Open to UI/UX Designer &amp; Front-End Internships / Roles</span>
+                    </div>
+
+                    <h1 class="hero-headline reveal">
+                        Designing clear, human-first <span class="serif-italic">digital products</span> — built to work in code.
+                    </h1>
+
+                    <p class="hero-subtext reveal">
+                        I’m <strong>Mehrin Kadhija S</strong>, a UI/UX Designer and Computer Science graduate (pursuing MCA) based in Tirunelveli. I bridge research-driven interface design with practical HTML, CSS, JavaScript, and full-stack fundamentals.
+                    </p>
+
+                    <div class="hero-actions reveal">
+                        <a href="#work" class="btn btn-lg btn-primary">
+                            <span>View Case Studies</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="Mehrin Kadhija S _2025.pdf" download class="btn btn-lg btn-secondary">
+                            <i class="fa-regular fa-file-lines"></i>
+                            <span>Download CV</span>
+                        </a>
+                    </div>
+
+                    <dl class="hero-metrics reveal">
+                        <div class="metric-cell">
+                            <dt>Recognition</dt>
+                            <dd>1st Prize, Web Contriver ’24</dd>
+                        </div>
+                        <div class="metric-cell">
+                            <dt>Academic</dt>
+                            <dd>B.Sc CS (8.5 CGPA) • MCA ’27</dd>
+                        </div>
+                        <div class="metric-cell">
+                            <dt>Location</dt>
+                            <dd>Tirunelveli • Remote / Relocate</dd>
+                        </div>
+                    </dl>
+                </div>
+
+                <!-- Editorial Portrait Frame -->
+                <div class="hero-portrait-col reveal">
+                    <div class="portrait-frame">
+                        <div class="portrait-image-wrap">
+                            <img src="House Warming (3).jpg" alt="Portrait of Mehrin Kadhija S" class="portrait-img" onerror="this.style.display='none'">
+                        </div>
+
+                        <div class="portrait-caption">
+                            <div>
+                                <span class="caption-name">Mehrin Kadhija S</span>
+                                <span class="caption-role">UI/UX Designer &amp; Web Developer</span>
+                            </div>
+                            <span class="caption-year font-mono">PORTFOLIO ’26</span>
+                        </div>
+
+                        <!-- Clean Non-Obscuring Accent Card -->
+                        <div class="portrait-float-card">
+                            <span class="float-icon"><i class="fa-solid fa-trophy"></i></span>
+                            <div>
+                                <strong>State-Level Winner</strong>
+                                <span>Web Contriver UI/UX Competition</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CORE DISCIPLINES STRIP -->
+        <section class="disciplines-strip" aria-label="Core Focus Areas">
+            <div class="container">
+                <div class="disciplines-grid">
+                    <div class="discipline-item reveal">
+                        <span class="disc-num font-mono">01</span>
+                        <div>
+                            <h3>User Research &amp; Flows</h3>
+                            <p>Journey mapping, heuristic audits, and simplifying multi-step friction points.</p>
+                        </div>
+                    </div>
+                    <div class="discipline-item reveal">
+                        <span class="disc-num font-mono">02</span>
+                        <div>
+                            <h3>Interface &amp; Visual Craft</h3>
+                            <p>Clean typographic hierarchy, responsive layouts, and WCAG-conscious contrast.</p>
+                        </div>
+                    </div>
+                    <div class="discipline-item reveal">
+                        <span class="disc-num font-mono">03</span>
+                        <div>
+                            <h3>Systems &amp; Prototyping</h3>
+                            <p>Reusable component libraries, spacing scales, and clickable Figma flows.</p>
+                        </div>
+                    </div>
+                    <div class="discipline-item reveal">
+                        <span class="disc-num font-mono">04</span>
+                        <div>
+                            <h3>Design-to-Code Execution</h3>
+                            <p>Translating layouts directly into semantic HTML, modern CSS, JS &amp; MySQL backends.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SELECTED WORK / CASE STUDIES -->
+        <section id="work" class="section">
+            <div class="container">
+                <div class="section-head-split reveal">
+                    <div>
+                        <span class="eyebrow font-mono">01 / SELECTED WORK</span>
+                        <h2 class="section-heading">Featured <span class="serif-italic">Case Studies</span></h2>
+                    </div>
+                    <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+                        <button class="filter-pill active" data-filter="all" type="button">All (5)</button>
+                        <button class="filter-pill" data-filter="mobile-app" type="button">Mobile App</button>
+                        <button class="filter-pill" data-filter="ecommerce" type="button">E-Commerce</button>
+                        <button class="filter-pill" data-filter="web-app" type="button">Full-Stack Web</button>
+                    </div>
+                </div>
+
+                <div class="projects-stack">
+
+                    <!-- PROJECT 1: FixMyCampus (Figma) -->
+                    <article class="project-row reveal" data-category="mobile-app">
+                        <div class="project-preview preview-mint">
+                            <div class="preview-topbar">
+                                <span class="font-mono">01 / MOBILE APP UX</span>
+                                <span class="preview-badge">Figma Prototype</span>
+                            </div>
+                            <div class="mock-stage">
+                                <div class="mock-phone">
+                                    <div class="mock-phone-notch"></div>
+                                    <div class="mock-phone-screen fmc-screen">
+                                        <div class="fmc-header">
+                                            <span class="fmc-brand">FixMyCampus</span>
+                                            <span class="fmc-pill">REPORT · TRACK · RESOLVE</span>
+                                        </div>
+                                        <div class="fmc-greeting">
+                                            <p>Hi, John! What issue are you facing on campus today?</p>
+                                        </div>
+                                        <div class="fmc-actions">
+                                            <div class="fmc-action-card">
+                                                <i class="fa-solid fa-circle-plus"></i>
+                                                <div>
+                                                    <strong>Report New Issue</strong>
+                                                    <span>Plumbing, Wi-Fi, Electrical…</span>
+                                                </div>
+                                            </div>
+                                            <div class="fmc-action-card">
+                                                <i class="fa-solid fa-list-check"></i>
+                                                <div>
+                                                    <strong>Track My Complaints</strong>
+                                                    <span>Filter &amp; view status updates</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="fmc-chips">
+                                            <span>Plumbing &amp; Water</span>
+                                            <span>Electrical</span>
+                                            <span>Internet &amp; Wi-Fi</span>
+                                        </div>
+                                        <div class="fmc-tabbar">
+                                            <span><i class="fa-solid fa-house"></i></span>
+                                            <span class="fmc-fab"><i class="fa-solid fa-plus"></i></span>
+                                            <span><i class="fa-regular fa-user"></i></span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="tag">Mobile App</span>
+                                <span class="tag">Figma</span>
+                                <span class="tag">Wireframing &amp; UI</span>
+                            </div>
+                            <h3 class="project-title">FixMyCampus — Campus Issue Reporting &amp; Tracking App</h3>
+                            <p class="project-desc">
+                                A student-focused mobile app designed in Figma to simplify reporting campus maintenance issues and tracking complaint progress. Covers the full journey from low-fidelity wireframes to 6 high-fidelity iPhone 16 screens.
+                            </p>
+
+                            <dl class="project-specs">
+                                <div>
+                                    <dt>Challenge</dt>
+                                    <dd>Students lacked a structured, transparent way to log facility issues and track resolution status.</dd>
+                                </div>
+                                <div>
+                                    <dt>Approach</dt>
+                                    <dd>Designed a 9-frame workflow (3 lo-fi wireframes + 6 hi-fi screens) with category chips, photo proof upload, and a Navy &amp; Mint UI kit.</dd>
+                                </div>
+                            </dl>
+
+                            <div class="project-actions">
+                                <button class="btn btn-primary open-modal-btn" data-modal="modal-fixmycampus" type="button">
+                                    <span>Read Case Study</span>
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </button>
+                                <a href="https://www.figma.com/design/HhBHgSOnDWaOFqdduocbQL/Untitled?node-id=30-2&t=2pDPJkFX2LN7SOSh-1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                                    <i class="fa-brands fa-figma"></i>
+                                    <span>Open in Figma</span>
+                                </a>
+                                <a href="https://github.com/mehrin2004/fixmycampus" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                                    <i class="fa-brands fa-github"></i>
+                                    <span>GitHub</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- PROJECT 2: CampusRide (Figma) -->
+                    <article class="project-row reverse reveal" data-category="mobile-app">
+                        <div class="project-preview preview-amber">
+                            <div class="preview-topbar">
+                                <span class="font-mono">02 / MOBILE APP UX</span>
+                                <span class="preview-badge">Figma Prototype</span>
+                            </div>
+                            <div class="mock-stage">
+                                <div class="mock-phone">
+                                    <div class="mock-phone-notch"></div>
+                                    <div class="mock-phone-screen cr-screen">
+                                        <div class="cr-header">
+                                            <div>
+                                                <span class="cr-brand">Campus<strong>Ride</strong></span>
+                                                <span class="cr-sub">ROHINI COLLEGE TRANSIT</span>
+                                            </div>
+                                            <span class="cr-avatar">M</span>
+                                        </div>
+                                        <div class="cr-demand-card">
+                                            <span class="cr-demand-kicker">SMART BUS DEMAND</span>
+                                            <strong>Riding campus bus today?</strong>
+                                            <div class="cr-demand-btns">
+                                                <span class="cr-btn-yes">Coming</span>
+                                                <span class="cr-btn-no">Not Coming</span>
+                                            </div>
+                                        </div>
+                                        <div class="cr-telemetry">
+                                            <div class="cr-tele-top">
+                                                <span class="cr-bus-badge">Bus 14A</span>
+                                                <span class="cr-route-pill">ON ROUTE</span>
+                                            </div>
+                                            <p class="cr-route-text">Vadukatchimathil → RCET</p>
+                                            <div class="cr-progress"><span style="width: 42%"></span></div>
+                                            <div class="cr-tele-meta font-mono">
+                                                <span>45 km/h</span>
+                                                <span>ETA 41 mins</span>
+                                            </div>
+                                        </div>
+                                        <div class="cr-tabbar">
+                                            <span class="cr-tab-active"><i class="fa-solid fa-location-dot"></i> Tracker</span>
+                                            <span><i class="fa-regular fa-comment-dots"></i> Issues</span>
+                                            <span><i class="fa-regular fa-bell"></i> Notices</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="tag">Mobile App</span>
+                                <span class="tag">Figma</span>
+                                <span class="tag">Transit &amp; GPS UX</span>
+                            </div>
+                            <h3 class="project-title">CampusRide — Rohini College Transit &amp; Live Bus Tracker</h3>
+                            <p class="project-desc">
+                                A campus transit mobile experience designed in Figma for Rohini College of Engineering &amp; Technology (RCET). Combines strict bus-number authentication, smart daily boarding demand checks, live GPS route telemetry, QR entry passes, and transport issue reporting.
+                            </p>
+
+                            <dl class="project-specs">
+                                <div>
+                                    <dt>Challenge</dt>
+                                    <dd>Students and transport coordinators lacked real-time bus ETA visibility, daily boarding counts, and a unified channel for transit notices.</dd>
+                                </div>
+                                <div>
+                                    <dt>Approach</dt>
+                                    <dd>Crafted 5 iPhone 16 screens covering Student/Admin sign-in, registration, a live Leaflet GPS dashboard with driver details &amp; CO₂ savings, complaints, and announcements.</dd>
+                                </div>
+                            </dl>
+
+                            <div class="project-actions">
+                                <button class="btn btn-primary open-modal-btn" data-modal="modal-campusride" type="button">
+                                    <span>Read Case Study</span>
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </button>
+                                <a href="https://www.figma.com/design/HhBHgSOnDWaOFqdduocbQL/Untitled?node-id=1-1539&t=Dpv74Ms3FqhdjvSd-1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                                    <i class="fa-brands fa-figma"></i>
+                                    <span>Open in Figma</span>
+                                </a>
+                                <a href="https://github.com/mehrin2004/CampusRide" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                                    <i class="fa-brands fa-github"></i>
+                                    <span>GitHub</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- PROJECT 3: ShopEase -->
+                    <article class="project-row reveal" data-category="ecommerce">
+                        <div class="project-preview preview-rose">
+                            <div class="preview-topbar">
+                                <span class="font-mono">03 / E-COMMERCE UX</span>
+                                <span class="preview-badge">Mobile &amp; Web</span>
+                            </div>
+                            <div class="mock-stage">
+                                <div class="mock-phone">
+                                    <div class="mock-phone-notch"></div>
+                                    <div class="mock-phone-screen">
+                                        <div class="mp-header">
+                                            <span class="mp-brand">ShopEase</span>
+                                            <span class="mp-bag"><i class="fa-solid fa-bag-shopping"></i> 2</span>
+                                        </div>
+                                        <div class="mp-hero-tile">
+                                            <span class="mp-kicker">NEW COLLECTION</span>
+                                            <strong>Minimal Everyday Wear</strong>
+                                            <span class="mp-cta">Shop Now →</span>
+                                        </div>
+                                        <div class="mp-cards">
+                                            <div class="mp-item">
+                                                <div class="mp-swatch sw-1"></div>
+                                                <span class="mp-title">Linen Tunic</span>
+                                                <span class="mp-price">₹1,299</span>
+                                            </div>
+                                            <div class="mp-item">
+                                                <div class="mp-swatch sw-2"></div>
+                                                <span class="mp-title">Canvas Tote</span>
+                                                <span class="mp-price">₹899</span>
+                                            </div>
+                                        </div>
+                                        <div class="mp-checkout-bar">
+                                            <span>Total ₹2,198</span>
+                                            <span class="mp-pay-btn">1-Tap Pay</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="tag">E-Commerce</span>
+                                <span class="tag">HTML &amp; CSS</span>
+                                <span class="tag">Checkout UX</span>
+                            </div>
+                            <h3 class="project-title">ShopEase — E-Commerce Storefront &amp; Frictionless Checkout</h3>
+                            <p class="project-desc">
+                                Designed and structured a clean e-commerce interface focusing on effortless product discovery and simplified mobile checkout. Reduced visual clutter with clear card hierarchy, upfront price visibility, and thumb-friendly actions.
+                            </p>
+
+                            <dl class="project-specs">
+                                <div>
+                                    <dt>Challenge</dt>
+                                    <dd>Dense product grids and hidden shipping steps create hesitation before checkout.</dd>
+                                </div>
+                                <div>
+                                    <dt>Approach</dt>
+                                    <dd>Structured layout using clean HTML/CSS architecture, sticky summary bars, and guest checkout flows.</dd>
+                                </div>
+                            </dl>
+
+                            <div class="project-actions">
+                                <button class="btn btn-primary open-modal-btn" data-modal="modal-ecommerce" type="button">
+                                    <span>Read Case Study</span>
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </button>
+                                <a href="https://github.com/mehrin2004" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                                    <i class="fa-brands fa-github"></i>
+                                    <span>GitHub</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- PROJECT 4: BloodDonor -->
+                    <article class="project-row reverse reveal" data-category="web-app">
+                        <div class="project-preview preview-crimson">
+                            <div class="preview-topbar">
+                                <span class="font-mono">04 / FULL-STACK WEB APP</span>
+                                <span class="preview-badge">Node.js &amp; MySQL</span>
+                            </div>
+                            <div class="mock-stage">
+                                <div class="mock-browser bd-browser">
+                                    <div class="mb-chrome bd-chrome">
+                                        <span class="mb-dots"><i></i><i></i><i></i></span>
+                                        <span class="mb-url font-mono">localhost:4000 • blood-donor-system</span>
+                                    </div>
+                                    <div class="bd-body">
+                                        <div class="bd-nav">
+                                            <span class="bd-logo"><i class="fa-solid fa-droplet"></i> BloodDonor</span>
+                                            <div class="bd-links">
+                                                <span>Home</span>
+                                                <span>Donors</span>
+                                                <span class="bd-cta-pill">Request Blood</span>
+                                            </div>
+                                        </div>
+                                        <div class="bd-hero">
+                                            <span class="bd-kicker font-mono">SAVE A LIFE TODAY</span>
+                                            <h4>Connect Donors With Urgent Requests</h4>
+                                            <div class="bd-stats-row">
+                                                <div><strong>120+</strong><span>Total Donors</span></div>
+                                                <div><strong>84</strong><span>Available Now</span></div>
+                                                <div><strong>13</strong><span>TN Cities</span></div>
+                                            </div>
+                                        </div>
+                                        <div class="bd-donors-grid">
+                                            <div class="bd-donor-card">
+                                                <span class="bd-blood-badge">O+</span>
+                                                <div>
+                                                    <strong>Arjun Kumar</strong>
+                                                    <span>Tirunelveli • <em class="bd-avail">● Available</em></span>
+                                                </div>
+                                            </div>
+                                            <div class="bd-donor-card">
+                                                <span class="bd-blood-badge">A+</span>
+                                                <div>
+                                                    <strong>Fathima N</strong>
+                                                    <span>Madurai • <em class="bd-avail">● Available</em></span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="tag">Full-Stack Web</span>
+                                <span class="tag">Express &amp; MySQL</span>
+                                <span class="tag">HTML / CSS / JS</span>
+                            </div>
+                            <h3 class="project-title">BloodDonor — Blood Donor Directory &amp; Request System</h3>
+                            <p class="project-desc">
+                                A full-stack single-page blood donor and urgent request platform powered by Express, MySQL (<code>mysql2</code>), and Multer. Features live donor search by blood group and city, donor photo uploads, 3-month donation eligibility tracking, and request fulfillment workflows.
+                            </p>
+
+                            <dl class="project-specs">
+                                <div>
+                                    <dt>Challenge</dt>
+                                    <dd>Finding verified, currently available blood donors by group and city during urgent medical needs takes too long across unorganized lists.</dd>
+                                </div>
+                                <div>
+                                    <dt>Approach</dt>
+                                    <dd>Built a responsive dark-themed SPA with 4 views, RESTful CRUD routes (<code>/api/donors</code>, <code>/api/requests</code>, <code>/api/stats</code>), and MySQL persistence.</dd>
+                                </div>
+                            </dl>
+
+                            <div class="project-actions">
+                                <button class="btn btn-primary open-modal-btn" data-modal="modal-blooddonor" type="button">
+                                    <span>Read Case Study</span>
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </button>
+                                <a href="https://github.com/mehrin2004/Blood_Donar" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                                    <i class="fa-brands fa-github"></i>
+                                    <span>View Repo</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- PROJECT 5: ExpenseTracker -->
+                    <article class="project-row reveal" data-category="web-app">
+                        <div class="project-preview preview-sand">
+                            <div class="preview-topbar">
+                                <span class="font-mono">05 / FULL-STACK WEB APP</span>
+                                <span class="preview-badge">Frontend + Backend</span>
+                            </div>
+                            <div class="mock-stage">
+                                <div class="mock-system">
+                                    <div class="ms-row-top">
+                                        <div class="ms-metric-box">
+                                            <span class="ms-lbl">Monthly Spending</span>
+                                            <strong class="ms-val">₹14,250</strong>
+                                            <span class="ms-trend">Tracked Live</span>
+                                        </div>
+                                        <div class="ms-metric-box">
+                                            <span class="ms-lbl">Categories</span>
+                                            <strong class="ms-val">6 Active</strong>
+                                            <span class="ms-trend">Validated</span>
+                                        </div>
+                                    </div>
+                                    <div class="ms-chart-card">
+                                        <div class="ms-chart-head">
+                                            <span>Expense Breakdown</span>
+                                            <span class="font-mono">ExpenseTracker</span>
+                                        </div>
+                                        <div class="ms-bars" aria-hidden="true">
+                                            <span style="height: 45%"></span>
+                                            <span style="height: 70%"></span>
+                                            <span style="height: 55%"></span>
+                                            <span style="height: 88%"></span>
+                                            <span style="height: 64%"></span>
+                                            <span style="height: 94%" class="bar-accent"></span>
+                                        </div>
+                                    </div>
+                                    <div class="ms-tokens">
+                                        <span class="token-dot t1"></span>
+                                        <span class="token-dot t2"></span>
+                                        <span class="token-dot t3"></span>
+                                        <span class="font-mono">Frontend UI • Node API • Validators</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="tag">Full-Stack Web</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">Node.js</span>
+                            </div>
+                            <h3 class="project-title">ExpenseTracker — Personal Expense &amp; Budget Web App</h3>
+                            <p class="project-desc">
+                                A full-stack personal expense tracking web application built with a clean frontend interface and dedicated Node.js backend (<code>server.js</code>). Designed to help users log daily expenses, validate inputs cleanly, and monitor spending at a glance.
+                            </p>
+
+                            <dl class="project-specs">
+                                <div>
+                                    <dt>Challenge</dt>
+                                    <dd>Logging daily expenses often feels tedious when forms lack clear validation or visual summaries.</dd>
+                                </div>
+                                <div>
+                                    <dt>Approach</dt>
+                                    <dd>Separated frontend UI and validation utilities (<code>validators.js</code>) from a structured Node.js backend with environment-safe configuration.</dd>
+                                </div>
+                            </dl>
+
+                            <div class="project-actions">
+                                <button class="btn btn-primary open-modal-btn" data-modal="modal-expensetracker" type="button">
+                                    <span>Read Case Study</span>
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </button>
+                                <a href="https://github.com/mehrin2004/ExpenseTracker" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                                    <i class="fa-brands fa-github"></i>
+                                    <span>View Repo</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="section section-alt">
+            <div class="container">
+                <div class="about-layout">
+
+                    <div class="about-narrative reveal">
+                        <span class="eyebrow font-mono">02 / ABOUT ME</span>
+                        <h2 class="section-heading">Designing with empathy, <span class="serif-italic">grounding</span> every pixel in logic.</h2>
+                        <p class="lead-copy">
+                            I’m pursuing my Master of Computer Applications (MCA) after graduating with a B.Sc. in Computer Science (8.5 CGPA).
+                        </p>
+                        <p>
+                            My path into UI/UX design started while building web projects: I realized that strong engineering only matters when people can navigate an interface without friction or guesswork. Combining visual layout craft with hands-on HTML, CSS, JavaScript, Node.js, and MySQL lets me design interfaces that respect both user needs and technical constraints.
+                        </p>
+                        <p>
+                            I enjoy breaking down messy workflows—like hotel reservations or online checkouts—into calm, structured experiences where every button, label, and state earns its place.
+                        </p>
+                    </div>
+
+                    <aside class="about-dossier reveal">
+                        <div class="dossier-card">
+                            <h3 class="dossier-title">Designer Dossier</h3>
+                            <ul class="dossier-list">
+                                <li>
+                                    <span class="d-key">Focus</span>
+                                    <span class="d-val">UI/UX Design &amp; Front-End Dev</span>
+                                </li>
+                                <li>
+                                    <span class="d-key">Current Study</span>
+                                    <span class="d-val">MCA (2025–2027)</span>
+                                </li>
+                                <li>
+                                    <span class="d-key">Undergraduate</span>
+                                    <span class="d-val">B.Sc CS — 8.5 CGPA</span>
+                                </li>
+                                <li>
+                                    <span class="d-key">Location</span>
+                                    <span class="d-val">Tirunelveli, Tamil Nadu</span>
+                                </li>
+                                <li>
+                                    <span class="d-key">Email</span>
+                                    <a href="mailto:mehrin2004@gmail.com" class="d-val d-link">mehrin2004@gmail.com</a>
+                                </li>
+                                <li>
+                                    <span class="d-key">Availability</span>
+                                    <span class="d-val d-accent">Internships &amp; Full-Time Roles</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </aside>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- INTERACTIVE 5-STAGE DESIGN PROCESS -->
+        <section id="process" class="section">
+            <div class="container">
+                <div class="section-head-split reveal">
+                    <div>
+                        <span class="eyebrow font-mono">03 / METHODOLOGY</span>
+                        <h2 class="section-heading">How I Take an Idea <span class="serif-italic">to Interface</span></h2>
+                    </div>
+                    <p class="section-note">Select a stage below to inspect the methods and deliverables I rely on.</p>
+                </div>
+
+                <div class="process-interactive reveal">
+                    <div class="process-tabs" role="tablist" aria-label="Design Process Stages">
+                        <button class="process-tab active" data-step="0" type="button" role="tab" aria-selected="true">
+                            <span class="tab-num font-mono">01</span>
+                            <span class="tab-title">Discover</span>
+                        </button>
+                        <button class="process-tab" data-step="1" type="button" role="tab" aria-selected="false">
+                            <span class="tab-num font-mono">02</span>
+                            <span class="tab-title">Define</span>
+                        </button>
+                        <button class="process-tab" data-step="2" type="button" role="tab" aria-selected="false">
+                            <span class="tab-num font-mono">03</span>
+                            <span class="tab-title">Wireframe</span>
+                        </button>
+                        <button class="process-tab" data-step="3" type="button" role="tab" aria-selected="false">
+                            <span class="tab-num font-mono">04</span>
+                            <span class="tab-title">Craft UI</span>
+                        </button>
+                        <button class="process-tab" data-step="4" type="button" role="tab" aria-selected="false">
+                            <span class="tab-num font-mono">05</span>
+                            <span class="tab-title">Build &amp; Test</span>
+                        </button>
+                    </div>
+
+                    <div class="process-stage-panel" id="process-panel">
+                        <div class="stage-meta">
+                            <span class="stage-counter font-mono" id="stage-counter">STAGE 01 / 05</span>
+                            <h3 id="stage-title">Empathize &amp; Discover</h3>
+                            <p id="stage-desc">Understanding user goals, friction points, and domain context through competitor audits, heuristic reviews, and focused user interviews before sketching a single screen.</p>
+                        </div>
+                        <div class="stage-deliverables-wrap">
+                            <span class="deliv-label font-mono">KEY DELIVERABLES</span>
+                            <ul class="stage-deliverables" id="stage-deliverables">
+                                <li>Competitor Benchmarking</li>
+                                <li>Empathy Mapping</li>
+                                <li>User Personas</li>
+                                <li>Pain-Point Audit</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS & TOOLKIT -->
+        <section id="skills" class="section section-alt">
+            <div class="container">
+                <div class="section-head-split reveal">
+                    <div>
+                        <span class="eyebrow font-mono">04 / CAPABILITIES</span>
+                        <h2 class="section-heading">Skills &amp; <span class="serif-italic">Technical Toolkit</span></h2>
+                    </div>
+                    <p class="section-note">A balanced toolkit spanning user-centered UI/UX craft and front-end web engineering.</p>
+                </div>
+
+                <div class="skills-grid reveal">
+                    <div class="skill-col">
+                        <div class="skill-col-head">
+                            <i class="fa-solid fa-compass-drafting"></i>
+                            <h3>UI/UX &amp; Product Design</h3>
+                        </div>
+                        <ul class="skill-tags">
+                            <li>User Research &amp; Flows</li>
+                            <li>Information Architecture</li>
+                            <li>Lo-Fi &amp; Hi-Fi Wireframing</li>
+                            <li>Interactive Prototyping</li>
+                            <li>Design Systems &amp; Tokens</li>
+                            <li>Responsive Layout Design</li>
+                            <li>Usability &amp; Heuristic Audits</li>
+                            <li>WCAG Contrast &amp; Accessibility</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-col">
+                        <div class="skill-col-head">
+                            <i class="fa-solid fa-code"></i>
+                            <h3>Front-End &amp; Database</h3>
+                        </div>
+                        <ul class="skill-tags">
+                            <li>Semantic HTML5</li>
+                            <li>Modern CSS3 (Flexbox / Grid)</li>
+                            <li>JavaScript (ES6+)</li>
+                            <li>Node.js Fundamentals</li>
+                            <li>MySQL Relational Schemas</li>
+                            <li>Responsive Breakpoints</li>
+                            <li>Design-to-Code Handoff</li>
+                            <li>Git &amp; GitHub Workflow</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-col">
+                        <div class="skill-col-head">
+                            <i class="fa-solid fa-layer-group"></i>
+                            <h3>Software &amp; Craft Tools</h3>
+                        </div>
+                        <div class="tool-tiles">
+                            <div class="tool-tile"><i class="fa-brands fa-figma"></i><span>Figma</span></div>
+                            <div class="tool-tile"><i class="fa-solid fa-diagram-project"></i><span>FigJam</span></div>
+                            <div class="tool-tile"><i class="fa-solid fa-pen-nib"></i><span>Adobe XD</span></div>
+                            <div class="tool-tile"><i class="fa-solid fa-bezier-curve"></i><span>Illustrator</span></div>
+                            <div class="tool-tile"><i class="fa-solid fa-image"></i><span>Photoshop</span></div>
+                            <div class="tool-tile"><i class="fa-solid fa-database"></i><span>MySQL</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CREDENTIALS: EDUCATION & HONORS -->
+        <section id="credentials" class="section">
+            <div class="container">
+                <div class="section-head-split reveal">
+                    <div>
+                        <span class="eyebrow font-mono">05 / BACKGROUND</span>
+                        <h2 class="section-heading">Education &amp; <span class="serif-italic">Recognition</span></h2>
+                    </div>
+                </div>
+
+                <div class="ledger-grid">
+
+                    <!-- Education Ledger -->
+                    <div class="ledger-col reveal">
+                        <h3 class="ledger-heading">Education</h3>
+                        <div class="ledger-list">
+                            <div class="ledger-item">
+                                <span class="ledger-year font-mono">2025 — 2027</span>
+                                <div class="ledger-content">
+                                    <h4>Master of Computer Applications (MCA)</h4>
+                                    <p class="ledger-org">Rohini College of Engineering and Technology</p>
+                                    <p class="ledger-detail">Advancing skills in software architecture, human-computer interaction, and user-centered web systems.</p>
+                                </div>
+                            </div>
+                            <div class="ledger-item">
+                                <span class="ledger-year font-mono">2022 — 2025</span>
+                                <div class="ledger-content">
+                                    <h4>B.Sc. in Computer Science <span class="score-badge">8.5 CGPA</span></h4>
+                                    <p class="ledger-org">Sadakathullah Appa College, Tirunelveli</p>
+                                    <p class="ledger-detail">Core foundations in web technologies, UI engineering, programming logic, and MySQL databases.</p>
+                                </div>
+                            </div>
+                            <div class="ledger-item">
+                                <span class="ledger-year font-mono">2022</span>
+                                <div class="ledger-content">
+                                    <h4>Higher Secondary Certificate (HSC) <span class="score-badge">75%</span></h4>
+                                    <p class="ledger-org">Annai Matriculation Higher Secondary School, Vallioor</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Honors & Certifications Ledger -->
+                    <div class="ledger-col reveal">
+                        <h3 class="ledger-heading">Honors &amp; Certifications</h3>
+                        <div class="ledger-list">
+                            <div class="ledger-item">
+                                <span class="ledger-year font-mono">2024</span>
+                                <div class="ledger-content">
+                                    <h4>1st Prize — State-Level Web Contriver Competition</h4>
+                                    <p class="ledger-org">Rose Mary College</p>
+                                    <p class="ledger-detail">Awarded first place across competing institutions for responsive web layout, visual hierarchy, and clean code structure.</p>
+                                </div>
+                            </div>
+                            <div class="ledger-item">
+                                <span class="ledger-year font-mono">2024</span>
+                                <div class="ledger-content">
+                                    <h4>2nd Prize — Inter-College Quiz Competition</h4>
+                                    <p class="ledger-org">Sadakathullah Appa College</p>
+                                    <p class="ledger-detail">Recognized for computing fundamentals, technology awareness, and analytical problem-solving.</p>
+                                </div>
+                            </div>
+                            <div class="ledger-item">
+                                <span class="ledger-year font-mono">CERTIFIED</span>
+                                <div class="ledger-content">
+                                    <h4>NPTEL — Enhancing Soft Skills and Personality</h4>
+                                    <p class="ledger-org">National Programme on Technology Enhanced Learning</p>
+                                    <p class="ledger-detail">Focused on structured communication, collaborative teamwork, and design/technical presentation clarity.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="section section-alt">
+            <div class="container">
+                <div class="contact-layout">
+
+                    <div class="contact-intro reveal">
+                        <span class="eyebrow font-mono">06 / CONTACT</span>
+                        <h2 class="section-heading">Let’s build something <span class="serif-italic">thoughtful</span> together.</h2>
+                        <p class="contact-sub">
+                            Actively open to <strong>UI/UX Designer</strong>, <strong>Product Design Intern</strong>, and <strong>Front-End Developer</strong> opportunities.
+                        </p>
+
+                        <div class="contact-channels">
+                            <div class="channel-row">
+                                <div>
+                                    <span class="channel-lbl font-mono">EMAIL</span>
+                                    <a href="mailto:mehrin2004@gmail.com" class="channel-val">mehrin2004@gmail.com</a>
+                                </div>
+                                <button type="button" class="btn btn-sm btn-secondary" id="copy-email-btn">
+                                    <i class="fa-regular fa-copy"></i>
+                                    <span>Copy</span>
+                                </button>
+                            </div>
+
+                            <div class="channel-row">
+                                <div>
+                                    <span class="channel-lbl font-mono">PHONE / WHATSAPP</span>
+                                    <a href="tel:+917418020016" class="channel-val">+91 7418020016</a>
+                                </div>
+                                <a href="https://wa.me/917418020016" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                    <span>Chat</span>
+                                </a>
+                            </div>
+
+                            <div class="channel-row">
+                                <div>
+                                    <span class="channel-lbl font-mono">PROFILES</span>
+                                    <div class="profile-links-inline">
+                                        <a href="https://www.linkedin.com/in/mehrin-kadhija-100b072b1/" target="_blank" rel="noopener noreferrer">LinkedIn <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                        <a href="https://github.com/mehrin2004" target="_blank" rel="noopener noreferrer">GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                        <a href="Mehrin Kadhija S _2025.pdf" download>Resume PDF <i class="fa-solid fa-arrow-down"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-card reveal">
+                        <h3>Send an Inquiry</h3>
+                        <p>Share details about a role, internship, or design collaboration.</p>
+
+                        <form id="portfolio-contact-form" class="inquiry-form" novalidate>
+                            <div class="form-row">
+                                <div class="field">
+                                    <label for="form-name">Your Name</label>
+                                    <input type="text" id="form-name" required placeholder="e.g. Ayesha / Hiring Team">
+                                </div>
+                                <div class="field">
+                                    <label for="form-email">Email Address</label>
+                                    <input type="email" id="form-email" required placeholder="you@company.com">
+                                </div>
+                            </div>
+                            <div class="field">
+                                <label for="form-subject">Subject</label>
+                                <input type="text" id="form-subject" required placeholder="UI/UX Internship or Design Role">
+                            </div>
+                            <div class="field">
+                                <label for="form-message">Message</label>
+                                <textarea id="form-message" rows="4" required placeholder="Tell me briefly about your team or project..."></textarea>
+                            </div>
+                            <div class="form-actions-row">
+                                <button type="submit" class="btn btn-lg btn-primary" id="form-submit-btn">
+                                    <span>Prepare Message</span>
+                                    <i class="fa-regular fa-paper-plane"></i>
+                                </button>
+                            </div>
+                            <div id="form-status-msg" class="form-status" role="status" aria-live="polite"></div>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p class="footer-brand">Mehrin Kadhija S <span class="muted">• Tirunelveli, India</span></p>
+            <p class="footer-copy">© 2026 Mehrin Kadhija S. Crafted with clean HTML, CSS &amp; JavaScript.</p>
+            <a href="#home" class="back-to-top">Top <i class="fa-solid fa-arrow-up"></i></a>
+        </div>
+    </footer>
+
+    <!-- MODAL 1: FixMyCampus -->
+    <div class="modal-backdrop" id="modal-fixmycampus" role="dialog" aria-modal="true" aria-labelledby="modal-fixmycampus-title">
+        <div class="modal-sheet">
+            <div class="modal-head">
+                <div>
+                    <span class="eyebrow font-mono">CASE STUDY 01</span>
+                    <h2 id="modal-fixmycampus-title">FixMyCampus — Campus Issue Reporting &amp; Tracking App</h2>
+                </div>
+                <button class="modal-close" data-close type="button" aria-label="Close modal">&times;</button>
+            </div>
+            <div class="modal-content">
+                <div class="modal-facts">
+                    <div><span>Role</span><strong>UI/UX Designer</strong></div>
+                    <div><span>Tool</span><strong>Figma</strong></div>
+                    <div><span>Screens</span><strong>3 Wireframes + 6 Hi-Fi</strong></div>
+                    <div><span>Platform</span><strong>Mobile (iPhone 16)</strong></div>
+                </div>
+                <div class="modal-block">
+                    <h3>01. Overview &amp; Problem</h3>
+                    <p>FixMyCampus is a mobile application designed to help students report campus-related maintenance issues and track complaints easily. Instead of relying on fragmented manual complaints, the app introduces a clear <strong>Report → Track → Resolve</strong> workflow.</p>
+                </div>
+                <div class="modal-block">
+                    <h3>02. Screen Flow &amp; Wireframing</h3>
+                    <ul class="clean-bullets">
+                        <li><strong>Authentication &amp; Onboarding:</strong> Student Login and Create Student Account flows collecting campus email, department, and academic year, plus quick access to the Admin Login Portal.</li>
+                        <li><strong>Home Dashboard:</strong> Personalized student greeting with three direct entry points — Report New Issue, Track My Complaints, and My Profile — anchored by a 3-tab bottom navigation bar.</li>
+                        <li><strong>Categorized Reporting:</strong> One-tap issue categories (Plumbing &amp; Water, Electrical &amp; Lights, Sanitation &amp; Hygiene, Internet &amp; Wi-Fi, Metal &amp; Locks, Furniture &amp; Civil) paired with location/room details and photo proof attachment.</li>
+                        <li><strong>Complaint Tracking &amp; Profile:</strong> Searchable reported-issues list with category filter chips and a dedicated student profile management view.</li>
+                    </ul>
+                </div>
+                <div class="modal-block">
+                    <h3>03. Visual Language &amp; UI Kit</h3>
+                    <p>Built on a structured <strong>Inter</strong> typographic scale (20px Bold headings to 12px helper text) and an accessible campus palette pairing authoritative Navy Blue (<code>#030D38</code>) headers with Forest Green (<code>#0B4E0D</code>) primary actions and Mint (<code>#C0F8D0</code>) status highlights.</p>
+                </div>
+            </div>
+            <div class="modal-foot">
+                <button class="btn btn-secondary" data-close type="button">Close</button>
+                <a href="https://github.com/mehrin2004/fixmycampus" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                    <i class="fa-brands fa-github"></i> View Repo
+                </a>
+                <a href="https://www.figma.com/design/HhBHgSOnDWaOFqdduocbQL/Untitled?node-id=30-2&t=2pDPJkFX2LN7SOSh-1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                    <i class="fa-brands fa-figma"></i> Open Figma Design
+                </a>
+            </div>
+        </div>
     </div>
 
-</section>
+    <!-- MODAL 2: CampusRide -->
+    <div class="modal-backdrop" id="modal-campusride" role="dialog" aria-modal="true" aria-labelledby="modal-campusride-title">
+        <div class="modal-sheet">
+            <div class="modal-head">
+                <div>
+                    <span class="eyebrow font-mono">CASE STUDY 02</span>
+                    <h2 id="modal-campusride-title">CampusRide — Rohini College Transit &amp; Live Bus Tracker</h2>
+                </div>
+                <button class="modal-close" data-close type="button" aria-label="Close modal">&times;</button>
+            </div>
+            <div class="modal-content">
+                <div class="modal-facts">
+                    <div><span>Role</span><strong>UI/UX Designer</strong></div>
+                    <div><span>Tool</span><strong>Figma</strong></div>
+                    <div><span>Screens</span><strong>5 Hi-Fi Mobile Screens</strong></div>
+                    <div><span>Platform</span><strong>iPhone 16 Mobile App</strong></div>
+                </div>
+                <div class="modal-block">
+                    <h3>01. Overview &amp; Context</h3>
+                    <p>CampusRide is a college transit mobile application designed in Figma for Rohini College of Engineering &amp; Technology (RCET). It connects students and transport administrators with live bus route tracking, daily boarding confirmations, digital QR entry passes, and transit announcements.</p>
+                </div>
+                <div class="modal-block">
+                    <h3>02. Key Screens &amp; Features</h3>
+                    <ul class="clean-bullets">
+                        <li><strong>Role-Based Sign In &amp; Registration:</strong> Student and Admin authentication with strict bus-number filtering (<code>STRICT BUS VIEW</code>), student roll/ID capture, and assigned bus stop selection.</li>
+                        <li><strong>Smart Bus Demand System:</strong> One-tap daily boarding confirmation (<code>Coming / Will Board</code> vs. <code>Not Coming</code>) so drivers and coordinators anticipate stop demand.</li>
+                        <li><strong>Live GPS Tracker &amp; Telemetry:</strong> Embedded map view paired with a high-contrast dark telemetry card displaying live speed, route progress, upcoming stop, ETA, driver license/rating, and Green Campus CO₂ savings.</li>
+                        <li><strong>Complaints &amp; Announcements:</strong> Dedicated tabs for reporting transport problems, tracking admin resolution updates, and reading official route notices.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="modal-foot">
+                <button class="btn btn-secondary" data-close type="button">Close</button>
+                <a href="https://github.com/mehrin2004/CampusRide" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                    <i class="fa-brands fa-github"></i> View Repo
+                </a>
+                <a href="https://www.figma.com/design/HhBHgSOnDWaOFqdduocbQL/Untitled?node-id=1-1539&t=Dpv74Ms3FqhdjvSd-1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                    <i class="fa-brands fa-figma"></i> Open Figma Design
+                </a>
+            </div>
+        </div>
+    </div>
 
-<footer>
-    <p>© 2026 Mehrin Kadhija | All Rights Reserved</p>
-</footer>
+    <!-- MODAL 3: ShopEase -->
+    <div class="modal-backdrop" id="modal-ecommerce" role="dialog" aria-modal="true" aria-labelledby="modal-ecommerce-title">
+        <div class="modal-sheet">
+            <div class="modal-head">
+                <div>
+                    <span class="eyebrow font-mono">CASE STUDY 03</span>
+                    <h2 id="modal-ecommerce-title">ShopEase — E-Commerce Storefront &amp; Checkout UX</h2>
+                </div>
+                <button class="modal-close" data-close type="button" aria-label="Close modal">&times;</button>
+            </div>
+            <div class="modal-content">
+                <div class="modal-facts">
+                    <div><span>Role</span><strong>UI/UX &amp; Front-End</strong></div>
+                    <div><span>Stack</span><strong>HTML, CSS, Figma</strong></div>
+                    <div><span>Focus</span><strong>Catalog &amp; Checkout Flow</strong></div>
+                    <div><span>Format</span><strong>Responsive Web &amp; Mobile</strong></div>
+                </div>
+                <div class="modal-block">
+                    <h3>01. Problem &amp; Goal</h3>
+                    <p>Online shoppers frequently drop off when product pages feel cluttered or when shipping costs and mandatory account creation appear unexpectedly at checkout. ShopEase was designed to keep browsing calm and checkout transparent from the very first tap.</p>
+                </div>
+                <div class="modal-block">
+                    <h3>02. Key Design Decisions</h3>
+                    <ul class="clean-bullets">
+                        <li><strong>Clear Visual Hierarchy:</strong> Balanced product imagery, concise pricing, and generous spacing so cards breathe naturally.</li>
+                        <li><strong>Thumb-Friendly Actions:</strong> Positioned cart summaries and primary checkout triggers within easy lower-screen reach on mobile viewports.</li>
+                        <li><strong>Structured HTML/CSS Foundation:</strong> Built the storefront layout using semantic HTML and clean CSS Grid/Flexbox rules for predictable responsiveness.</li>
+                    </ul>
+                </div>
+                <div class="modal-block">
+                    <h3>03. Key Takeaway</h3>
+                    <p>Translating Figma layouts directly into HTML and CSS highlighted how grid breakpoints and spacing tokens keep multi-device storefront layouts consistent without heavy overrides.</p>
+                </div>
+            </div>
+            <div class="modal-foot">
+                <button class="btn btn-secondary" data-close type="button">Close</button>
+                <a href="https://github.com/mehrin2004" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                    <i class="fa-brands fa-github"></i> View GitHub Profile
+                </a>
+            </div>
+        </div>
+    </div>
 
-<script>
-const toggleBtn = document.getElementById("menu-toggle");
-const navLinks = document.getElementById("nav-links");
-const navItems = document.querySelectorAll("#nav-links a");
+    <!-- MODAL 4: BloodDonor -->
+    <div class="modal-backdrop" id="modal-blooddonor" role="dialog" aria-modal="true" aria-labelledby="modal-blooddonor-title">
+        <div class="modal-sheet">
+            <div class="modal-head">
+                <div>
+                    <span class="eyebrow font-mono">CASE STUDY 04</span>
+                    <h2 id="modal-blooddonor-title">BloodDonor — Blood Donor Directory &amp; Request System</h2>
+                </div>
+                <button class="modal-close" data-close type="button" aria-label="Close modal">&times;</button>
+            </div>
+            <div class="modal-content">
+                <div class="modal-facts">
+                    <div><span>Role</span><strong>UI &amp; Full-Stack Developer</strong></div>
+                    <div><span>Frontend</span><strong>HTML5, CSS3, Vanilla JS</strong></div>
+                    <div><span>Backend</span><strong>Express + Multer</strong></div>
+                    <div><span>Database</span><strong>MySQL (<code>mysql2/promise</code>)</strong></div>
+                </div>
+                <div class="modal-block">
+                    <h3>01. Problem &amp; Goal</h3>
+                    <p>During medical emergencies, locating an eligible blood donor with the right blood group and nearby city needs to be instant. BloodDonor replaces scattered contacts with a searchable donor directory and an active blood-request board.</p>
+                </div>
+                <div class="modal-block">
+                    <h3>02. Key Features &amp; Architecture</h3>
+                    <ul class="clean-bullets">
+                        <li><strong>4-View Single Page Interface:</strong> Seamless navigation across <em>Home</em> (live stats), <em>Add/Edit Donor</em>, <em>All Donors</em>, and <em>Blood Requests</em> with responsive mobile support and toast feedback.</li>
+                        <li><strong>Smart Filtering &amp; Validation:</strong> Instant filtering by name, Tamil Nadu city suggestions, blood group (<code>A+</code> to <code>AB-</code>), and 3-month donation eligibility, backed by 10-digit mobile number validation.</li>
+                        <li><strong>Express REST API &amp; Photo Uploads:</strong> Structured <code>/api/donors</code>, <code>/api/requests</code>, and <code>/api/stats</code> endpoints with Multer image uploads (up to 5 MB) and automatic file cleanup on deletion.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="modal-foot">
+                <button class="btn btn-secondary" data-close type="button">Close</button>
+                <a href="https://github.com/mehrin2004/Blood_Donar" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                    <i class="fa-brands fa-github"></i> View Blood_Donar on GitHub
+                </a>
+            </div>
+        </div>
+    </div>
 
-toggleBtn.addEventListener("click", () => {
-    navLinks.classList.toggle("active");
-});
+    <!-- MODAL 5: ExpenseTracker -->
+    <div class="modal-backdrop" id="modal-expensetracker" role="dialog" aria-modal="true" aria-labelledby="modal-expensetracker-title">
+        <div class="modal-sheet">
+            <div class="modal-head">
+                <div>
+                    <span class="eyebrow font-mono">CASE STUDY 05</span>
+                    <h2 id="modal-expensetracker-title">ExpenseTracker — Personal Expense &amp; Budget Web App</h2>
+                </div>
+                <button class="modal-close" data-close type="button" aria-label="Close modal">&times;</button>
+            </div>
+            <div class="modal-content">
+                <div class="modal-facts">
+                    <div><span>Role</span><strong>UI &amp; Full-Stack Developer</strong></div>
+                    <div><span>Frontend</span><strong>Modular JS &amp; Validators</strong></div>
+                    <div><span>Backend</span><strong>Node.js (<code>server.js</code>)</strong></div>
+                    <div><span>Source</span><strong>GitHub Repository</strong></div>
+                </div>
+                <div class="modal-block">
+                    <h3>01. Purpose &amp; User Flow</h3>
+                    <p>ExpenseTracker was built to make daily expense logging quick and approachable. Instead of overwhelming users with spreadsheet-style tables, the interface separates quick entry, clear input validation, and categorized spending summaries.</p>
+                </div>
+                <div class="modal-block">
+                    <h3>02. Architecture &amp; Engineering</h3>
+                    <ul class="clean-bullets">
+                        <li><strong>Separated Frontend &amp; Backend:</strong> Organized cleanly into dedicated <code>frontend/</code> and <code>backend/</code> modules for maintainability.</li>
+                        <li><strong>Client-Side Validation:</strong> Built reusable form validation helpers (<code>src/utils/validators.js</code>) to catch invalid entries before submission.</li>
+                        <li><strong>Backend Server &amp; Config:</strong> Powered by a Node.js backend (<code>server.js</code>) with environment templates (<code>.env.example</code>) for secure deployment.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="modal-foot">
+                <button class="btn btn-secondary" data-close type="button">Close</button>
+                <a href="https://github.com/mehrin2004/ExpenseTracker" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                    <i class="fa-brands fa-github"></i> View ExpenseTracker on GitHub
+                </a>
+            </div>
+        </div>
+    </div>
 
-navItems.forEach(item => {
-    item.addEventListener("click", () => {
-        navLinks.classList.remove("active");
-    });
-});
-</script>
+    <!-- Toast Notification -->
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
 </body>
 </html>
